@@ -1,0 +1,19 @@
+# Keep this public repo text-only
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.mp4
+*.mov
+*.html
+.DS_Store
+.env
+*.pem
+*.key
+*cookie*
+*token*
+*credential*
